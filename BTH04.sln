@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bai03", "Bai03\Bai03.csproj", "{205CD0B0-DEEE-44E9-B0E0-F57AE5646DCD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bai04", "Bai04\Bai04.csproj", "{F097A330-FC76-4D12-89F9-91E0B8FC67EA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bai05", "Bai05\Bai05.csproj", "{2577C1A1-22E6-41EE-9E22-0E92A2882D6C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bai06", "Bai06\Bai06.csproj", "{06605DEF-12E1-4C05-AA7E-BB8E77815940}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{205CD0B0-DEEE-44E9-B0E0-F57AE5646DCD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{205CD0B0-DEEE-44E9-B0E0-F57AE5646DCD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{205CD0B0-DEEE-44E9-B0E0-F57AE5646DCD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{205CD0B0-DEEE-44E9-B0E0-F57AE5646DCD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F097A330-FC76-4D12-89F9-91E0B8FC67EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F097A330-FC76-4D12-89F9-91E0B8FC67EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F097A330-FC76-4D12-89F9-91E0B8FC67EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F097A330-FC76-4D12-89F9-91E0B8FC67EA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2577C1A1-22E6-41EE-9E22-0E92A2882D6C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2577C1A1-22E6-41EE-9E22-0E92A2882D6C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2577C1A1-22E6-41EE-9E22-0E92A2882D6C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2577C1A1-22E6-41EE-9E22-0E92A2882D6C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{06605DEF-12E1-4C05-AA7E-BB8E77815940}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{06605DEF-12E1-4C05-AA7E-BB8E77815940}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{06605DEF-12E1-4C05-AA7E-BB8E77815940}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{06605DEF-12E1-4C05-AA7E-BB8E77815940}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
